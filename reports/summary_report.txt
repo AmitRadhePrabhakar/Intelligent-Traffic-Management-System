@@ -1,0 +1,75 @@
+============================================================
+TRAFFIC & PUBLIC TRANSPORT REPORT
+============================================================
+Period: 01 Dec 2026 to 07 Dec 2026
+Total passengers: 26,495
+
+ROUTE-WISE SUMMARY
+            total_passengers  avg_passengers_per_hour  avg_speed  avg_congestion  busiest_hour
+route_code                                                                                    
+G4                      8979                    71.26      24.34            0.39            17
+500C                    8853                    70.26      24.53            0.39            17
+R101                    8663                    68.75      24.82            0.38            10
+
+TIME-WISE (HOURLY) SUMMARY
+      total_passengers  avg_passengers  avg_speed  avg_congestion
+hour                                                             
+5                  842           40.10      31.93            0.20
+6                  835           39.76      32.34            0.19
+7                  821           39.10      31.51            0.21
+8                 2423          115.38      13.51            0.66
+9                 2516          119.81      13.00            0.68
+10                2514          119.71      12.79            0.68
+11                 828           39.43      30.53            0.24
+12                 891           42.43      30.17            0.25
+13                 830           39.52      32.91            0.18
+14                 830           39.52      31.72            0.21
+15                 819           39.00      31.79            0.21
+16                 855           40.71      31.68            0.21
+17                2562          122.00      12.18            0.70
+18                2442          116.29      13.80            0.65
+19                2445          116.43      14.84            0.63
+20                2357          112.24      14.64            0.63
+21                 898           42.76      30.38            0.24
+22                 787           37.48      32.40            0.19
+
+PEAK HOURS (avg passengers > 107.9)
+hour
+8     115.4
+9     119.8
+10    119.7
+17    122.0
+18    116.3
+19    116.4
+20    112.2
+
+TOP 5 BUSIEST STOPS
+stop_id
+S005    4950
+S002    4594
+S003    3362
+S010    2446
+S007    2359
+
+MOST CONGESTED ROUTE/HOUR SLOTS
+route_code  hour
+R101        17      0.78
+G4          17      0.73
+            9       0.72
+            10      0.71
+500C        10      0.71
+R101        18      0.70
+500C        8       0.70
+            9       0.70
+            20      0.69
+R101        9       0.68
+
+PASSENGERS BY WEEKDAY
+weekday
+Monday       3777
+Tuesday      3687
+Wednesday    3942
+Thursday     3777
+Friday       3674
+Saturday     3934
+Sunday       3704

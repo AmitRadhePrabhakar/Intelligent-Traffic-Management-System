@@ -1,0 +1,4 @@
+route_code,total_passengers,avg_passengers_per_hour,avg_speed,avg_congestion,busiest_hour
+G4,8979,71.26,24.34,0.39,17
+500C,8853,70.26,24.53,0.39,17
+R101,8663,68.75,24.82,0.38,10
